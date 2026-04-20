@@ -1,0 +1,206 @@
+/* ==========================
+   BODY & CONTAINER
+========================== */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 900px;
+    margin: 100px auto 20px; /* add space for fixed navbar */
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* ==========================
+   NAVBAR
+========================== */
+.navbar {
+    background-color: #078888;
+    color: #fff;
+    padding: 10px 20px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-right: 38px;
+}
+
+.navbar .logo {
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #fff;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 18px;
+    margin-left: auto;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.nav-links li {
+    margin: 0;
+}
+
+.nav-links li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+    padding: 8px 12px;
+    border-radius: 4px;
+    white-space: nowrap;
+}
+
+.nav-links li a:hover {
+    background-color: #056666;
+    color: #fff;
+}
+
+/* ==========================
+   HEADINGS & TEXT
+========================== */
+h1, h2 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 18px;
+    color: #555;
+}
+
+/* ==========================
+   TABLES
+========================== */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #078888;
+    color: #fff;
+}
+
+/* ==========================
+   FORM INPUTS & BUTTONS
+========================== */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea,
+select {
+    width: 80%;
+    max-width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    box-sizing: border-box;
+    display: block;
+}
+
+.container form input,
+.container form textarea,
+.container form select {
+    width: 100%;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #999;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 160px;
+}
+
+input:focus, textarea:focus, select:focus {
+    border-color: #4facfe;
+    outline: none;
+}
+
+button, .btn {
+    padding: 10px 15px;
+    background-color: #078888;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+button:hover, .btn:hover {
+    background-color: #056666;
+}
+
+/* ==========================
+   POSTS
+========================== */
+.post {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 5px;
+    background: #fff;
+}
+
+.post h3 {
+    color: #078888;
+    margin-bottom: 10px;
+}
+
+.post small {
+    color: #555;
+}
+
+
+a {
+    text-decoration: none;
+    color: #078888;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+.bottom-links {
+    margin-top: 20px;
+}
+
+.bottom-links a {
+    color: #078888;
+    font-weight: bold;
+}
+
+.bottom-links a:hover {
+    text-decoration: underline;
+}
